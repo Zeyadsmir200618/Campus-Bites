@@ -1,0 +1,31 @@
+name: campus_bites
+description: University Campus Food Ordering App (Flutter + Supabase + Firebase Auth & Storage)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  supabase_flutter: ^2.8.0
+  provider: ^6.1.2
+  image_picker: ^1.1.2
+  flutter_local_notifications: ^23.0.4
+  intl: ^0.20.3
+  google_fonts: ^6.3.3
+  flutter_animate: ^4.5.2
+  hive_ce: ^2.26.7
+  hive_ce_flutter: ^2.6.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
