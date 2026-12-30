@@ -180,8 +180,8 @@ flutter test
 
 Misr International University, supervised by **Dr. Ahmed Gamal Habashy**.
 
-| Member | Main areas |
-|---|---|
+| Member 
+|---
 | Zeyad Mohamed Samir (Team Leader) 
 | Ahmed Tamer
 | Mariam Mostafa 
